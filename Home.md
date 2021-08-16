@@ -1,0 +1,9 @@
+Welcome to the Machine-Learning wiki!
+
+
+# ## **Machine learning**
+
+
+Q ) What is Machine Learning? 
+Ans: Machine learning is a tool to learn machine human behavior so that it can take part in some desired activity of which a human want.
+It is a part of Artificial Intelligence. 

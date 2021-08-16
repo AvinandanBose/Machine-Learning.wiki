@@ -14,6 +14,6 @@ It is a part of Artificial Intelligence.
 
 Q) Types of Machine learning:
 
-https://coschedule.s3.amazonaws.com/106308/910af4fa-63fa-4346-a2f2-ef280e8a250f/1576687016462.png
+![](https://coschedule.s3.amazonaws.com/106308/910af4fa-63fa-4346-a2f2-ef280e8a250f/1576687016462.png)
 1. 
 
